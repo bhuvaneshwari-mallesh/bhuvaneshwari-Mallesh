@@ -6,6 +6,7 @@ the parts most side projects skip: cache invalidation, token rotation, payment w
 multi-stage Docker builds. Going deeper on retrieval and agent systems now, and writing
 down what breaks as I build it.
 
+<a href="https://bhuvaneshwari-mallesh.github.io/Bhuvaneshwari-Mallesh---Portfolio/"><img src="https://img.shields.io/badge/Portfolio-16132B?style=flat-square&logo=githubpages&logoColor=E3B23C&labelColor=16132B"></a>
 <a href="https://linkedin.com/in/bhuvaneshwari-mallesh"><img src="https://img.shields.io/badge/LinkedIn-16132B?style=flat-square&logo=linkedin&logoColor=E3B23C&labelColor=16132B"></a>
 <a href="https://leetcode.com/u/bhuvnaaa/"><img src="https://img.shields.io/badge/LeetCode-100%2B%20solved-16132B?style=flat-square&logo=leetcode&logoColor=E3B23C&labelColor=16132B"></a>
 <a href="https://abhyasalearning.in/"><img src="https://img.shields.io/badge/Abhyasa-live-16132B?style=flat-square&logo=googlechrome&logoColor=F2EBD9&labelColor=16132B"></a>
@@ -161,6 +162,7 @@ anymore.
 
 Open to software engineering and full-stack roles.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-live-16132B?style=flat-square&logo=githubpages&logoColor=E3B23C&labelColor=16132B)](https://bhuvaneshwari-mallesh.github.io/Bhuvaneshwari-Mallesh---Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bhuvaneshwari--mallesh-16132B?style=flat-square&logo=linkedin&logoColor=E3B23C&labelColor=16132B)](https://linkedin.com/in/bhuvaneshwari-mallesh)
 [![Email](https://img.shields.io/badge/Email-bhuvanamallesh08%40gmail.com-16132B?style=flat-square&logo=gmail&logoColor=E3B23C&labelColor=16132B)](mailto:bhuvanamallesh08@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-bhuvnaaa-16132B?style=flat-square&logo=leetcode&logoColor=A79CC4&labelColor=16132B)](https://leetcode.com/u/bhuvnaaa/)
